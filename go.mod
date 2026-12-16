@@ -1,6 +1,6 @@
 module github.com/code-gorilla-au/pyrotic
 
-go 1.27.1
+go 1.27.5
 
 require (
 	github.com/code-gorilla-au/odize v1.3.6
